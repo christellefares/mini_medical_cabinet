@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connexion</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Connexion</h2>
+
+    <form method="POST" action="/">
+        <div class="input-group">
+            <span>📧</span>
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="input-group">
+            <span>🔒</span>
+            <input type="password" name="password" placeholder="Mot de passe" required>
+        </div>
+
+        <button type="submit">Se connecter</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <div class="links">
+        <a href="/forgot_password">Mot de passe oublié ?</a><br>
+        <a href="/register">Créer un compte</a>
+    </div>
+</div>
+
+</body>
+</html>

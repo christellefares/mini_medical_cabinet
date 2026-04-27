@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Créer un compte</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Créer un compte</h2>
+
+    <form method="POST">
+        <div class="input-group">
+            <span>📧</span>
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <div class="input-group">
+            <span>🔒</span>
+            <input type="password" name="password" placeholder="Mot de passe" required>
+        </div>
+
+        <div class="input-group">
+            <span>🔑</span>
+            <input type="text" name="code" placeholder="Code admin" required>
+        </div>
+
+        <button type="submit">Créer un compte</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+
+    {% if success %}
+    <p style="color:green; text-align:center;">{{ success }}</p>
+    {% endif %}
+
+    
+    <div class="links">
+        <a href="/">Retour à la connexion</a>
+    </div>
+</div>
+
+</body>
+</html>

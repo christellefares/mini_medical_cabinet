@@ -1,0 +1,120 @@
+/* Reset default browser margins and set a clean, modern font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Create a soft, professional background and center the login box */
+body {
+    background-color: #f4f7f6; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Style the main login container with a subtle shadow */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Clean, dark-gray header */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Style the input wrappers to look like modern, cohesive fields */
+.input-group {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    transition: border-color 0.3s ease;
+}
+
+/* Highlight the field slightly when the user clicks into it */
+.input-group:focus-within {
+    border-color: #3498db;
+    background-color: #ffffff;
+}
+
+/* Tone down the emojis so they look more like interface icons */
+.input-group span {
+    margin-right: 12px;
+    font-size: 1.1em;
+    opacity: 0.6;
+    filter: grayscale(100%); /* Optional: makes emojis black and white for a stricter professional look */
+}
+
+/* Remove default borders from the actual input fields */
+.input-group input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 1em;
+    color: #333;
+}
+
+/* Trustworthy blue submission button */
+button {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Highly visible but polished error message styling */
+.error {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    border: 1px solid #f87171;
+}
+
+/* Space out and style the bottom links */
+.links {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.links a {
+    color: #7f8c8d;
+    text-decoration: none;
+    font-size: 0.9em;
+    display: inline-block;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: #3498db;
+}
