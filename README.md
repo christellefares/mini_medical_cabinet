@@ -4,7 +4,9 @@
 ## 📖 Description
 This project is a web app developed to manage a medical cabinet's daily operations.
 It aims to digitize and centralize patient records, appointments, and consultations by providing a simple and efficient solution for medical staff.
-
+This project was developed collaboratively by two contributors, with a clear division of responsibilities:
+- Backend: Christelle Fares  
+- Frontend: Maria Kayssar
 
 
 
@@ -64,6 +66,10 @@ Steps:
 - Enhance security (hashed passwords, CSRF protection, input validation)
 
 
+## 📁 Project Structure
+- app.py → main application file (backend) 
+- /templates → contains html files: forgot_password / index / list_view / login / register / reset_password
+- /static → pictures +   css file (style)
 
 ## ▶️ How to Run the Project
 
