@@ -52,7 +52,6 @@ Steps:
 ## 🧠 What I Learned
 - Writing cleaner and more structured Python code
 - Working with SQLite databases and Flask routing
-- Using Git for version control and collaboration
 - Integrating email functionality with Flask-Mail and Gmail SMTP
 - Debugging and problem-solving strategies
 
