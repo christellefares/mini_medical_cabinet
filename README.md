@@ -17,7 +17,6 @@ This project was developed collaboratively by two contributors, with a clear div
 - Flask-Mail (email/password reset system)
 - Werkzeug (password security)
 - HTML / CSS + Jinja2 (frontend templates)
-- Git & GitHub
 
 
 
